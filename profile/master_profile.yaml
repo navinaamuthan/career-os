@@ -22,8 +22,13 @@ personal:
     - "United States"
     - "Remote"
   preferred_industries:
-    - "Energy systems"
-    - "Industrial optimization"
+    - "Automotive / EV"
+    - "HVAC / Building systems"
+    - "Energy / Utilities"
+    - "Oil & Gas"
+    - "Industrial power & equipment"
+    - "Aerospace"
+    - "Tech / data-center thermal & hardware"
   salary_expectation: null  # explicit: no salary expectation for any role
   work_authorization_notes: >
     Indian passport. Currently on US graduate (F-1) visa at Texas A&M.
@@ -233,19 +238,70 @@ certifications:
     score: "104/120"
 
 preferences:
-  dream_companies: []  # TODO
+  dream_companies:
+    - Tesla
+    - GM
+    - Rivian
+    - GE Vernova
+    - Trane Technologies
+    - Carrier
+    - Johnson Controls
+    - Arup
+    - ExxonMobil
+    - Chevron
+    - Baker Hughes
+    - Schlumberger (SLB)
+    - NextEra Energy
+    - Duke Energy
+    - Constellation Energy
+    - Southern Company
+    - Dominion Energy
+    - Exelon
+    - AES Corporation
+    - Sempra Energy
+    - PG&E
+    - Xcel Energy
+    - Entergy
+    - Daikin
+    - Lennox International
+    - Emerson (Copeland)
+    - Danfoss
+    - Ford
+    - Stellantis
+    - Lucid Motors
+    - Panasonic Energy
+    - Redwood Materials
+    - Halliburton
+    - ConocoPhillips
+    - Phillips 66
+    - Occidental Petroleum
+    - Air Products
+    - Linde
+    - Siemens Energy
+    - Mitsubishi Power
+    - Cummins
+    - Caterpillar
+    - Honeywell
+    - Eaton
+    - Parker Hannifin
+    - Collins Aerospace
+    - Honeywell Aerospace
+    - NVIDIA
+    - Meta
+    - Google
+    - Microsoft
   preferred_job_titles:
     - "Mechanical Engineering Intern"
-    - "CAE Intern"
-    - "Energy Systems Intern"
+    - "Thermal Engineer Intern"
+    - "Thermal Design Engineer Intern"
   remote: true
-  hybrid: null  # TODO
-  onsite: null  # TODO
+  hybrid: true
+  onsite: true
   visa_sponsorship_needed: true
-  research_roles: null  # TODO
+  research_roles: false
   industry_roles: true
   internship: true
-  full_time: false  # TODO: post-May-2027 interest
+  full_time: false
   target_terms:
     - "Fall 2026"
     - "Spring 2027"
@@ -256,3 +312,5 @@ notes:
   - "No salary expectation for internships or other roles."
   - "Experience entries confirmed by product owner (2026-07-27)."
   - "B.Tech years confirmed 2021–2025; exact months optional."
+  - "Targets (titles/companies/any-mode/industry) from Arjun 2026-07-27 — see profile/targets.yaml."
+  - "Notion Resources link noted but private; not scraped into repo."

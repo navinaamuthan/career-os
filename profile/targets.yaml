@@ -1,0 +1,88 @@
+# Arjun's target search context (product-owner provided 2026-07-27)
+# Source: conversation answers + Notion Resources (private link; not scraped)
+
+job_titles:
+  - "Mechanical Engineering Intern"
+  - "Thermal Engineer Intern"
+  - "Thermal Design Engineer Intern"
+
+# Work mode: any (remote + hybrid + onsite)
+work_modes:
+  remote: true
+  hybrid: true
+  onsite: true
+
+# Industry focus (derived from target company set; industry roles preferred)
+industries:
+  - "Automotive / EV"
+  - "HVAC / Building systems"
+  - "Energy / Utilities"
+  - "Oil & Gas"
+  - "Industrial power & equipment"
+  - "Aerospace"
+  - "Tech / data-center thermal & hardware"
+
+preferred_companies:
+  - Tesla
+  - GM
+  - Rivian
+  - GE Vernova
+  - Trane Technologies
+  - Carrier
+  - Johnson Controls
+  - Arup
+  - ExxonMobil
+  - Chevron
+  - Baker Hughes
+  - Schlumberger (SLB)
+  - NextEra Energy
+  - Duke Energy
+  - Constellation Energy
+  - Southern Company
+  - Dominion Energy
+  - Exelon
+  - AES Corporation
+  - Sempra Energy
+  - PG&E
+  - Xcel Energy
+  - Entergy
+  - Daikin
+  - Lennox International
+  - Emerson (Copeland)
+  - Danfoss
+  - Ford
+  - Stellantis
+  - Lucid Motors
+  - Panasonic Energy
+  - Redwood Materials
+  - Halliburton
+  - ConocoPhillips
+  - Phillips 66
+  - Occidental Petroleum
+  - Air Products
+  - Linde
+  - Siemens Energy
+  - Mitsubishi Power
+  - Cummins
+  - Caterpillar
+  - Honeywell
+  - Eaton
+  - Parker Hannifin
+  - Collins Aerospace
+  - Honeywell Aerospace
+  - NVIDIA
+  - Meta
+  - Google
+  - Microsoft
+
+keywords:
+  - mechanical engineering intern
+  - thermal engineer intern
+  - thermal design engineer intern
+  - thermal
+  - heat transfer
+  - HVAC
+  - energy systems
+  - ANSYS
+  - SolidWorks
+  - CFD

@@ -176,12 +176,15 @@ Statuses: `provisional` (assumed until confirmed) · `accepted` · `rejected` ·
 - **Decision:** Enable Greenhouse/Lever/Ashby/RemoteOK public APIs; keep LinkedIn/Indeed/Workday/Google Jobs disabled until explicit approval
 - **Rationale:** ToS/credential safety.
 
-## D-025 · Generation mode
+## D-026 · Arjun target search context
 
 - **Date:** 2026-07-27
 - **Status:** accepted
-- **Decision:** Deterministic profile-grounded generators are primary; LLM provider optional enhancement behind interface
-- **Rationale:** Works offline; never fabricates; LLM optional when keys present.
+- **Decision:** Store titles/companies/any-mode/industry in `profile/targets.yaml`, mirrored into preferences + internship mode + ranking company boost
+- **Titles:** Mechanical Engineering Intern; Thermal Engineer Intern; Thermal Design Engineer Intern
+- **Mode:** any (remote + hybrid + onsite)
+- **Focus:** industry roles across EV, HVAC, energy/utilities, O&G, industrial, aerospace, tech thermal
+- **Rationale:** Product-owner answers from Arjun (Notion Resources link is private; not scraped)
 
 ---
 

@@ -1,6 +1,5 @@
 # Profile TODO — Phase 1 open items
 
-Product owner will supply these later. Placeholders remain in YAML until then.
 Do not invent values.
 
 ## Personal / links
@@ -30,12 +29,12 @@ Do not invent values.
 
 ## Preferences
 
-- [ ] Dream companies
-- [ ] Preferred job titles (beyond seeded ME/CAE/Energy intern)
-- [ ] Hybrid vs onsite preference
-- [ ] Research roles yes/no
+- [x] Dream / preferred companies → `profile/targets.yaml` + preferences
+- [x] Preferred job titles → Mechanical / Thermal / Thermal Design Intern
+- [x] Work mode → any (remote + hybrid + onsite)
+- [x] Industry focus → industry roles across EV, HVAC, energy, O&G, industrial, aerospace, tech thermal
 - [ ] Full-time after graduation yes/no
-- [ ] Blacklist / preferred companies for search
+- [ ] Blacklist companies (if any)
 
 ## Corrections
 
@@ -51,3 +50,4 @@ Do not invent values.
 - [x] Experience entries confirmed
 - [x] Preferred locations: United States, Remote
 - [x] No salary expectation for any role
+- [x] Target titles + company list + any-mode + industry (2026-07-27)

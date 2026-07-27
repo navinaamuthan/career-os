@@ -7,15 +7,14 @@ modes:
   internship:
     preferred_job_titles:
       - Mechanical Engineering Intern
-      - CAE Intern
-      - Energy Systems Intern
-      - Thermal Intern
+      - Thermal Engineer Intern
+      - Thermal Design Engineer Intern
     remote: true
     hybrid: true
     onsite: true
     include_internships: true
     include_graduate_roles: false
-    include_research_roles: true
+    include_research_roles: false
     include_full_time: false
     ranking:
       perfect_fit_threshold: 70
@@ -23,11 +22,15 @@ modes:
       create_packs_for: perfect_fit
     keywords:
       - mechanical engineering intern
-      - CAE
+      - thermal engineer intern
+      - thermal design engineer intern
       - thermal
+      - heat transfer
+      - HVAC
       - energy systems
       - ANSYS
       - SolidWorks
+      - CFD
 
   full_time:
     preferred_job_titles:

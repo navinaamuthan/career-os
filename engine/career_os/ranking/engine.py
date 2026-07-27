@@ -105,6 +105,15 @@ def rank_job(
     perfect_t = float(thresholds.get("perfect_fit_threshold", 70))
     aspirational_t = float(thresholds.get("aspirational_threshold", 50))
 
+    # Preferred companies from preferences / targets
+    from career_os.core.text import load_yaml
+
+    prefs = load_yaml(root / "profile" / "preferences.yaml")
+    preferred_companies = [
+        c.lower() for c in (prefs.get("search") or {}).get("preferred_companies") or []
+    ]
+    preferred_companies += [c.lower() for c in profile.preferences.dream_companies]
+
     jd = f"{job.title}\n{job.description or ''}"
     jd_tokens = tokenize(jd)
     skills = _profile_skill_tokens(profile)
@@ -123,16 +132,17 @@ def rank_job(
         for t in tokenize(title)
     }
     title_hit = bool(title_tokens & title_pref) or any(
-        t in job.title.lower() for t in ("intern", "co-op", "mechanical", "cae", "thermal")
+        t in job.title.lower()
+        for t in ("intern", "co-op", "mechanical", "thermal", "cae")
     )
 
     location_score = 0.0
     loc = (job.location or "").lower()
     remote = (job.remote_type or "").lower()
-    prefs = [p.lower() for p in profile.personal.preferred_locations]
-    if any("remote" in p for p in prefs) and ("remote" in loc or remote == "remote"):
+    prefs_loc = [p.lower() for p in profile.personal.preferred_locations]
+    if any("remote" in p for p in prefs_loc) and ("remote" in loc or remote == "remote"):
         location_score = 1.0
-    elif any("united states" in p or p == "us" or p == "usa" for p in prefs):
+    elif any("united states" in p or p == "us" or p == "usa" for p in prefs_loc):
         if any(
             x in loc for x in ("united states", "usa", "us", "tx", "texas", "remote")
         ) or not loc:
@@ -152,13 +162,23 @@ def rank_job(
                 "OPT/STEM OPT available ~3 years post-grad"
             )
 
+    company_boost = 0.0
+    company_hit = any(
+        pref in job.company.lower() or job.company.lower() in pref
+        for pref in preferred_companies
+        if pref
+    )
+    if company_hit:
+        company_boost = 0.15
+
     skill_ratio = len(skill_overlap) / max(1, min(12, len(jd_tokens)))
     domain_ratio = len(domain_overlap) / max(1, min(20, len(jd_tokens)))
     score = (
-        0.35 * min(1.0, skill_ratio * 8)
-        + 0.30 * min(1.0, domain_ratio * 6)
+        0.30 * min(1.0, skill_ratio * 8)
+        + 0.25 * min(1.0, domain_ratio * 6)
         + 0.20 * (1.0 if title_hit else 0.2)
-        + 0.15 * location_score
+        + 0.10 * location_score
+        + company_boost
     )
     score = round(min(1.0, score) * 100, 1)
 
@@ -166,6 +186,8 @@ def rank_job(
     gaps = sorted(t for t in toolish if t not in expanded_skills)
 
     reasons: list[str] = []
+    if company_hit:
+        reasons.append(f"Target company match: {job.company}")
     if skill_overlap:
         reasons.append(
             f"Ontology-aware skill match: {', '.join(sorted(skill_overlap)[:8])}"
@@ -190,10 +212,14 @@ def rank_job(
         strategy = "Role looks senior — only apply if JD accepts new grads; otherwise skip."
     elif score >= perfect_t:
         category = FitCategory.PERFECT_FIT
-        strategy = "Lead with Simulation Labs + solar tracking metrics; emphasize ANSYS/SolidWorks."
+        strategy = (
+            "Lead with thermal/solar/ANSYS evidence; emphasize heat transfer + CAD."
+            if company_hit
+            else "Lead with Simulation Labs + solar tracking metrics; emphasize ANSYS/SolidWorks."
+        )
     elif score >= aspirational_t or (intern and score >= aspirational_t - 10):
         category = FitCategory.ASPIRATIONAL
-        strategy = "Emphasize transferable simulation/energy projects; address skill gaps honestly."
+        strategy = "Emphasize transferable thermal/energy projects; address skill gaps honestly."
     else:
         category = FitCategory.UNDERFIT
         strategy = "Weak match — consider only if preferred company."
