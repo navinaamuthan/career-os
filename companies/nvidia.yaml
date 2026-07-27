@@ -1,0 +1,22 @@
+industry: Semiconductors / AI
+products:
+  - GPUs
+  - AI platforms
+  - Automotive compute
+mission: Solve challenges that can't be solved any other way.
+engineering_focus:
+  - Systems
+  - Hardware
+  - Software/AI infrastructure
+technologies:
+  - CUDA
+  - Python
+  - Systems design
+values:
+  - Invention
+  - Speed
+  - Ambition
+hiring_patterns:
+  - Internships across hardware/software
+  - Strong project evidence preferred
+notes: Public knowledge only.

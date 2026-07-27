@@ -1,0 +1,33 @@
+# Resume generation rules
+# Status: provisional defaults accepted to unblock Phases 2/6 (product owner may revise)
+
+format:
+  max_pages: 1
+  bullet_style: metrics_preferred  # metrics_preferred | star | car
+  require_action_verbs: true
+  ats_optimization: high
+  max_experience_bullets: 3
+  max_project_bullets: 3
+  max_skills_per_category: 12
+
+content:
+  never_fabricate: true
+  allow_rephrasing: true
+  require_metric_when_available: true
+  include_objective: true
+  include_publications: true
+  include_leadership: true
+  include_certifications: true
+
+latex:
+  template: templates/resume/resume_template.tex
+  font: "Helvetica"
+  margin_in: 0.6
+
+selection:
+  # When a job description is provided, prefer bullets/skills overlapping JD tokens
+  jd_keyword_boost: true
+  min_overlap_to_prioritize: 1
+
+output:
+  directory: generated/resumes

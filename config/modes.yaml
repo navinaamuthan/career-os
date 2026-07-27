@@ -1,0 +1,139 @@
+# Search mode profiles — switch without editing multiple files.
+# Activate with: career-os mode set internship
+
+active: internship
+
+modes:
+  internship:
+    preferred_job_titles:
+      - Mechanical Engineering Intern
+      - CAE Intern
+      - Energy Systems Intern
+      - Thermal Intern
+    remote: true
+    hybrid: true
+    onsite: true
+    include_internships: true
+    include_graduate_roles: false
+    include_research_roles: true
+    include_full_time: false
+    ranking:
+      perfect_fit_threshold: 70
+      aspirational_threshold: 50
+      create_packs_for: perfect_fit
+    keywords:
+      - mechanical engineering intern
+      - CAE
+      - thermal
+      - energy systems
+      - ANSYS
+      - SolidWorks
+
+  full_time:
+    preferred_job_titles:
+      - Mechanical Engineer
+      - CAE Engineer
+      - Thermal Engineer
+      - Energy Systems Engineer
+    remote: true
+    hybrid: true
+    onsite: true
+    include_internships: false
+    include_graduate_roles: true
+    include_research_roles: true
+    include_full_time: true
+    ranking:
+      perfect_fit_threshold: 65
+      aspirational_threshold: 45
+      create_packs_for: perfect_fit
+    keywords:
+      - mechanical engineer
+      - CAE
+      - thermal
+      - energy systems
+
+  research:
+    preferred_job_titles:
+      - Research Intern
+      - Research Assistant
+      - Computational Research Intern
+    remote: true
+    hybrid: true
+    onsite: true
+    include_internships: true
+    include_graduate_roles: true
+    include_research_roles: true
+    include_full_time: false
+    ranking:
+      perfect_fit_threshold: 60
+      aspirational_threshold: 40
+      create_packs_for: aspirational
+    keywords:
+      - research
+      - CFD
+      - thermal
+      - publication
+      - simulation
+
+  phd:
+    preferred_job_titles:
+      - PhD Intern
+      - Research Scientist Intern
+    remote: true
+    hybrid: true
+    onsite: true
+    include_internships: true
+    include_graduate_roles: false
+    include_research_roles: true
+    include_full_time: false
+    ranking:
+      perfect_fit_threshold: 55
+      aspirational_threshold: 35
+      create_packs_for: aspirational
+    keywords:
+      - phd
+      - research
+      - computational
+
+  startup:
+    preferred_job_titles:
+      - Mechanical Engineering Intern
+      - Founding Engineer Intern
+      - Hardware Intern
+    remote: true
+    hybrid: true
+    onsite: true
+    include_internships: true
+    include_graduate_roles: true
+    include_research_roles: false
+    include_full_time: false
+    ranking:
+      perfect_fit_threshold: 55
+      aspirational_threshold: 40
+      create_packs_for: aspirational
+    keywords:
+      - startup
+      - hardware
+      - mechanical
+
+  big_tech:
+    preferred_job_titles:
+      - Hardware Engineering Intern
+      - Operations Engineering Intern
+      - Mechanical Engineering Intern
+    remote: true
+    hybrid: true
+    onsite: true
+    include_internships: true
+    include_graduate_roles: true
+    include_research_roles: false
+    include_full_time: false
+    ranking:
+      perfect_fit_threshold: 75
+      aspirational_threshold: 55
+      create_packs_for: perfect_fit
+    keywords:
+      - hardware
+      - operations
+      - mechanical
+      - intern

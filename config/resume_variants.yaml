@@ -1,0 +1,50 @@
+# Resume emphasis variants — reusable starting points before JD-specific tailoring.
+
+variants:
+  mechanical:
+    description: "General mechanical engineering internship emphasis"
+    objective_focus: "mechanical design, analysis, and industrial optimization"
+    prefer_sections: [experience, projects, skills, education]
+    boost_technologies: [SolidWorks, ANSYS, MATLAB, Python]
+    boost_keywords: [mechanical, design, analysis, manufacturing]
+    deprioritize: [photography, pop culture]
+
+  research:
+    description: "Research / publication-forward emphasis"
+    objective_focus: "computational research in thermal and fluid systems"
+    prefer_sections: [research, projects, education, experience]
+    boost_technologies: [ANSYS Fluent, CFD, Python, MATLAB]
+    boost_keywords: [research, publication, simulation, cfd, thermal]
+    deprioritize: [photography, clubs]
+
+  energy:
+    description: "Energy systems and renewables emphasis"
+    objective_focus: "energy systems, solar, and thermal storage optimization"
+    prefer_sections: [projects, experience, skills, research]
+    boost_technologies: [ANSYS Fluent, Arduino, Solar, TES]
+    boost_keywords: [energy, solar, thermal, renewable, storage]
+    deprioritize: [photography]
+
+  manufacturing:
+    description: "Manufacturing and CAD drafting emphasis"
+    objective_focus: "CAD, drawings, and manufacturing support"
+    prefer_sections: [experience, skills, projects, education]
+    boost_technologies: [SolidWorks, Fusion 360, Bentley MicroStation]
+    boost_keywords: [manufacturing, cad, isometric, maintenance]
+    deprioritize: [photography]
+
+  automotive:
+    description: "Automotive / vehicle systems emphasis"
+    objective_focus: "vehicle systems, brakes, and performance engineering"
+    prefer_sections: [leadership, experience, projects, skills]
+    boost_technologies: [SolidWorks, ANSYS]
+    boost_keywords: [automotive, vehicle, brakes, baja, sae]
+    deprioritize: [photography]
+
+  aerospace:
+    description: "Aerospace / aerodynamics emphasis"
+    objective_focus: "aerodynamic simulation and aircraft performance"
+    prefer_sections: [experience, projects, skills, research]
+    boost_technologies: [ANSYS Fluent, CFD]
+    boost_keywords: [aerospace, aerodynamic, aircraft, wing, cfd]
+    deprioritize: [photography]

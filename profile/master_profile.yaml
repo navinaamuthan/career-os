@@ -1,0 +1,258 @@
+# Master Profile — DRAFT (incomplete)
+# Confirmed fields: personal contact, nationality/visa notes, MS dates,
+# preferred locations, no salary expectation.
+# Remaining gaps: see profile/PROFILE_TODO.md
+#
+# schema_version must match engine expectations.
+
+schema_version: "1.0.0"
+
+personal:
+  full_name: "Arjun Arumuga Perumal"
+  email: "arjun2602@tamu.edu"
+  phone: "+1 (979) 326-2438"
+  linkedin: null  # TODO
+  github: null  # TODO
+  portfolio: null  # TODO
+  location: "College Station, Texas"
+  nationality: "Indian (Indian passport)"
+  visa_status: "US F-1 graduate student; post-graduation OPT/STEM OPT (~3 years) expected"
+  availability: "Internships Fall 2026 / Spring 2027; MS graduation May 2027"
+  preferred_locations:
+    - "United States"
+    - "Remote"
+  preferred_industries:
+    - "Energy systems"
+    - "Industrial optimization"
+  salary_expectation: null  # explicit: no salary expectation for any role
+  work_authorization_notes: >
+    Indian passport. Currently on US graduate (F-1) visa at Texas A&M.
+    Graduating May 2027. Eligible for post-graduation study/work authorization
+    for approximately 3 years (OPT + STEM OPT). Employer sponsorship still needed
+    for longer-term work authorization beyond that window.
+
+objective: >
+  Mechanical Engineering graduate student with hands-on experience.
+  Skilled in SolidWorks, ANSYS, MATLAB, and Python, focused on energy
+  systems and industrial optimization. Seeking engineering internship
+  for Fall 2026 and Spring 2027.
+
+education:
+  - degree: "Master of Science"
+    field: "Mechanical Engineering"
+    institution: "Texas A&M University"
+    location: "College Station, TX"
+    start_date: "2025-01-01"  # TODO: confirm month (year confirmed 2025)
+    end_date: "2027-05-01"
+    gpa: "3.33/4"
+    coursework: []  # TODO
+    thesis: null  # TODO
+    awards: []  # TODO
+
+  - degree: "Bachelor of Technology"
+    field: "Mechanical Engineering"
+    institution: "VIT Chennai"
+    location: "Chennai, Tamil Nadu, India"
+    start_date: "2021-01-01"  # year confirmed 2021; exact month TODO if needed
+    end_date: "2025-01-01"  # year confirmed 2025; exact month TODO if needed
+    gpa: "8.36/10"
+    coursework: []  # TODO
+    thesis: null  # TODO
+    awards: []  # TODO
+
+experience:
+  - company: "Simulation Labs"
+    role: "CAE Engineer Intern"
+    location: "College Station, TX"
+    start_date: "2025-08-01"
+    end_date: null
+    is_current: true
+    responsibilities: []
+    achievements:
+      - >
+        Conducted simulation studies on wing flap features using ANSYS Fluent,
+        improving aerodynamic efficiency by 15% and overall aircraft performance.
+      - >
+        Provided technical insights through life cycle thinking, reducing fuel
+        consumption and enhancing aircraft stability.
+    metrics:
+      - "15% aerodynamic efficiency improvement"
+    technologies:
+      - "ANSYS Fluent"
+
+  - company: "Dow Chemical International PVT LTD"
+    role: "Project Intern"
+    location: "Chennai"
+    start_date: "2023-10-01"
+    end_date: "2023-11-01"
+    is_current: false
+    responsibilities: []
+    achievements:
+      - >
+        Created isometric drawings for mechanical structures using SolidWorks
+        and Bentley MicroStation, boosting maintenance efficiency.
+      - >
+        Troubleshot proactively and implemented timely solutions, enhancing
+        structural integrity and reducing downtime.
+    metrics: []
+    technologies:
+      - "SolidWorks"
+      - "Bentley MicroStation"
+
+projects:
+  - title: "1 Degree of Freedom Auto-Tilting Solar Panel"
+    organization: "Texas A&M University"
+    location: "College Station"
+    start_date: "2025-08-01"
+    end_date: "2025-12-01"
+    problem: "Static PV panels underutilize available solar resource."
+    objectives:
+      - "Design a sensor-less 1DOF solar tracking system"
+    methods:
+      - "Geometry-based sun path prediction"
+      - "Low-cost test rig"
+      - "DAQ with Arduino Nano"
+    technologies:
+      - "Arduino Nano"
+    results:
+      - "65.9% increase in energy yield vs static PV panels during experimentation"
+    lessons: []
+    github: null
+    report: null
+    images: []
+    videos: []
+
+  - title: >
+      Performance Optimization of Solar Thermal Energy Storage Systems
+      through Novel Fin Configurations and Nano-Enhanced Phase Change Materials
+    organization: "VIT Chennai"
+    location: "Chennai"
+    start_date: "2024-11-01"
+    end_date: "2025-04-01"
+    problem: "Thermal bottlenecks limit TES efficiency and scalability."
+    objectives:
+      - "Optimize solar TES via novel fin configurations and NEPCMs"
+    methods:
+      - "ANSYS Fluent numerical simulation of heat transfer, melting, solidification"
+    technologies:
+      - "ANSYS Fluent"
+    results:
+      - "Improved energy storage and retrieval efficiency (qualitative — quantify if possible)"
+    lessons: []
+    github: null
+    report: null
+    images: []
+    videos: []
+
+research:
+  - kind: publication
+    citation: >
+      Bushan, SV Vijaya, S. Rithvik, A. P. Arjun, and R. Harish.
+      CFD approach to hybrid ventilation for mitigating hydrogen leak
+      dispersion in double-decker fuel cell bus cabins.
+      Building and Environment (2026): 114255
+    url: null
+    year: 2026
+
+  - kind: publication
+    citation: >
+      Raju, A., Siddharth, S., Jain, J., Arjun, A. P., Srinivasan, L., & Sivarajan, S.
+      A Generative Approach to Mass Optimization of Wheel Assembly.
+      2024. In Advances in Machinery, Materials Science and Engineering Application X
+      (pp. 23-30). IOS Press
+    url: null
+    year: 2024
+
+skills:
+  programming:
+    - "Python"
+    - "MATLAB"
+  engineering_software:
+    - "Adobe Creative Suite"
+    - "P&IDs"
+  cad:
+    - "SolidWorks"
+    - "Fusion 360"
+    - "Bentley MicroStation"
+  simulation:
+    - "ANSYS"
+    - "ANSYS Fluent"
+  manufacturing: []
+  cloud: []
+  ai: []
+  languages:
+    - "English (proficient)"
+    - "Tamil (native)"
+  soft_skills: []
+  other: []
+
+leadership:
+  - organization: "The Road Runners, VIT Chennai"
+    role: "Brakes Department Lead"
+    start_date: "2023-09-01"
+    end_date: "2024-11-01"
+    highlights:
+      - "Led and mentored a team of 6"
+      - "Managed recruitment, interviewing, and training"
+      - "Collaborated across departments on brake system performance"
+      - "Conducted regular reviews for feedback and morale"
+
+  - organization: "Photography Club VIT Chennai"
+    role: "Photography team"
+    start_date: "2022-12-01"
+    end_date: "2024-12-01"
+    highlights:
+      - "Documented college events through photography and videography"
+
+  - organization: "SAEINDIA"
+    role: "Student Member"
+    start_date: "2022-12-01"
+    end_date: "2024-12-01"
+    highlights:
+      - "Participated in webinars and BAJA SAE 2023 Phase 2"
+
+  - organization: "Pop Culture Club, VIT Chennai"
+    role: "Design Department"
+    start_date: "2024-02-01"
+    end_date: "2024-06-01"
+    highlights:
+      - "Increased social media engagement via strategic visual content"
+
+certifications:
+  - name: "SOLIDWORKS CAD Design Professional (CSWP)"
+    issuer: "SOLIDWORKS"
+    issued_on: "2024-07-01"
+    score: null
+  - name: "SOLIDWORKS CAD Design Associate (CSWA)"
+    issuer: "SOLIDWORKS"
+    issued_on: "2024-06-01"
+    score: null
+  - name: "TOEFL"
+    issuer: "ETS"
+    issued_on: "2024-11-01"
+    score: "104/120"
+
+preferences:
+  dream_companies: []  # TODO
+  preferred_job_titles:
+    - "Mechanical Engineering Intern"
+    - "CAE Intern"
+    - "Energy Systems Intern"
+  remote: true
+  hybrid: null  # TODO
+  onsite: null  # TODO
+  visa_sponsorship_needed: true
+  research_roles: null  # TODO
+  industry_roles: true
+  internship: true
+  full_time: false  # TODO: post-May-2027 interest
+  target_terms:
+    - "Fall 2026"
+    - "Spring 2027"
+
+notes:
+  - "See profile/PROFILE_TODO.md for open questions."
+  - "Visa: F-1 now; ~3 years OPT/STEM OPT after May 2027 graduation; sponsorship still needed long-term."
+  - "No salary expectation for internships or other roles."
+  - "Experience entries confirmed by product owner (2026-07-27)."
+  - "B.Tech years confirmed 2021–2025; exact months optional."

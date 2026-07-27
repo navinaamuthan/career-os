@@ -1,0 +1,11 @@
+services:
+  career-os:
+    build: .
+    volumes:
+      - ./profile:/app/profile
+      - ./generated:/app/generated
+      - ./database:/app/database
+      - ./logs:/app/logs
+      - ./.env:/app/.env:ro
+    environment:
+      CAREER_OS_ENV: development

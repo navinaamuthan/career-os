@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Career OS Dashboard</title>
+    <style>
+      :root {
+        --ink: #12201a;
+        --mist: #e7efe9;
+        --ember: #c45c26;
+        --sand: #f3ebe0;
+      }
+      body {
+        margin: 0;
+        font-family: "Source Sans 3", Helvetica, Arial, sans-serif;
+        background: linear-gradient(160deg, var(--sand), var(--mist));
+        color: var(--ink);
+      }
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 2rem 1.25rem 4rem;
+      }
+      h1 {
+        font-family: Georgia, serif;
+        font-size: 2.2rem;
+      }
+      .card {
+        background: rgba(255, 255, 255, 0.55);
+        border: 1px solid rgba(18, 32, 26, 0.08);
+        padding: 1rem 1.25rem;
+        margin: 1rem 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 0.5rem;
+        border-bottom: 1px solid rgba(18, 32, 26, 0.1);
+        font-size: 0.95rem;
+      }
+      .muted {
+        color: rgba(18, 32, 26, 0.6);
+      }
+      code {
+        background: rgba(18, 32, 26, 0.06);
+        padding: 0.1rem 0.35rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Career OS Dashboard</h1>
+      <p class="muted">
+        Loads <code>../generated/reports/dashboard.json</code> after
+        <code>career-os run pipeline</code>.
+      </p>
+      <div id="stats" class="card">Loading…</div>
+      <div class="card">
+        <h2>Applications</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Title</th>
+              <th>Status</th>
+              <th>Updated</th>
+            </tr>
+          </thead>
+          <tbody id="apps"></tbody>
+        </table>
+      </div>
+      <div class="card">
+        <h2>Recent rankings</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Score</th>
+              <th>Fit</th>
+              <th>Company</th>
+              <th>Title</th>
+            </tr>
+          </thead>
+          <tbody id="ranks"></tbody>
+        </table>
+      </div>
+    </main>
+    <script>
+      async function load() {
+        const el = document.getElementById("stats");
+        try {
+          const res = await fetch("../generated/reports/dashboard.json");
+          if (!res.ok) throw new Error("dashboard.json missing — run pipeline first");
+          const data = await res.json();
+          const a = data.analytics || {};
+          el.innerHTML = `
+            <strong>Applications:</strong> ${a.applications_total ?? 0}<br/>
+            <strong>Interview rate:</strong> ${((a.interview_rate || 0) * 100).toFixed(1)}%<br/>
+            <strong>Response rate:</strong> ${((a.response_rate || 0) * 100).toFixed(1)}%<br/>
+            <strong>Top gaps:</strong> ${(a.top_skill_gaps || []).slice(0, 5).map((x) => x[0]).join(", ") || "—"}
+          `;
+          document.getElementById("apps").innerHTML = (data.applications || [])
+            .map(
+              (row) =>
+                `<tr><td>${row.company}</td><td>${row.title}</td><td>${row.status}</td><td>${row.updated_at || ""}</td></tr>`
+            )
+            .join("");
+          document.getElementById("ranks").innerHTML = (data.rankings_sample || [])
+            .map(
+              (row) =>
+                `<tr><td>${row.score}</td><td>${row.category}</td><td>${row.company}</td><td>${row.title}</td></tr>`
+            )
+            .join("");
+        } catch (err) {
+          el.textContent = String(err.message || err);
+        }
+      }
+      load();
+    </script>
+  </body>
+</html>

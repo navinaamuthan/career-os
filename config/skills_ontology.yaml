@@ -1,0 +1,79 @@
+# Skills ontology — parent concepts expand matching for children and aliases.
+# A JD asking for "CFD" matches profile skills under the CFD tree.
+
+version: "1.0"
+
+nodes:
+  CFD:
+    aliases: ["computational fluid dynamics", "fluid dynamics"]
+    children:
+      ANSYS Fluent:
+        aliases: ["fluent", "ansys fluent"]
+        children:
+          Turbulence Models:
+            aliases: ["turbulence", "k-epsilon", "k-omega", "rans", "les"]
+          Heat Transfer:
+            aliases: ["thermal", "conduction", "convection", "heat transfer"]
+          Multiphase Flow:
+            aliases: ["multiphase", "vof", "two-phase"]
+      OpenFOAM:
+        aliases: ["openfoam"]
+      Star-CCM+:
+        aliases: ["starccm", "star-ccm"]
+
+  CAD:
+    aliases: ["computer aided design", "3d modeling", "3d modelling"]
+    children:
+      SolidWorks:
+        aliases: ["solidworks", "cswp", "cswa"]
+      Fusion 360:
+        aliases: ["fusion360", "fusion 360"]
+      AutoCAD:
+        aliases: ["autocad"]
+      CATIA:
+        aliases: ["catia"]
+      Bentley MicroStation:
+        aliases: ["microstation", "bentley"]
+
+  FEA:
+    aliases: ["finite element", "finite element analysis", "structural analysis"]
+    children:
+      ANSYS Mechanical:
+        aliases: ["ansys mechanical", "mechanical apdl"]
+      Abaqus:
+        aliases: ["abaqus"]
+      Nastran:
+        aliases: ["nastran"]
+
+  Programming:
+    aliases: ["coding", "software"]
+    children:
+      Python:
+        aliases: ["python3"]
+      MATLAB:
+        aliases: ["matlab"]
+        children:
+          Simulink:
+            aliases: ["simulink", "matlab simulink"]
+      C++:
+        aliases: ["cpp", "c plus plus"]
+
+  Manufacturing:
+    aliases: ["production", "fabrication"]
+    children:
+      GD&T:
+        aliases: ["gdt", "geometric dimensioning", "tolerancing"]
+      CNC:
+        aliases: ["cnc machining"]
+      Additive Manufacturing:
+        aliases: ["3d printing", "additive"]
+
+  Energy Systems:
+    aliases: ["energy", "renewable energy", "thermal systems"]
+    children:
+      Solar:
+        aliases: ["pv", "photovoltaic", "solar thermal"]
+      TES:
+        aliases: ["thermal energy storage", "pcm", "phase change"]
+      HVAC:
+        aliases: ["hvac"]

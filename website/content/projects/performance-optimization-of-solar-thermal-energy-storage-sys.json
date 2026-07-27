@@ -1,0 +1,25 @@
+{
+  "title": "Performance Optimization of Solar Thermal Energy Storage Systems through Novel Fin Configurations and Nano-Enhanced Phase Change Materials\n",
+  "organization": "VIT Chennai",
+  "location": "Chennai",
+  "start_date": "2024-11-01",
+  "end_date": "2025-04-01",
+  "problem": "Thermal bottlenecks limit TES efficiency and scalability.",
+  "objectives": [
+    "Optimize solar TES via novel fin configurations and NEPCMs"
+  ],
+  "methods": [
+    "ANSYS Fluent numerical simulation of heat transfer, melting, solidification"
+  ],
+  "technologies": [
+    "ANSYS Fluent"
+  ],
+  "results": [
+    "Improved energy storage and retrieval efficiency (qualitative \u2014 quantify if possible)"
+  ],
+  "lessons": [],
+  "github": null,
+  "report": null,
+  "images": [],
+  "videos": []
+}

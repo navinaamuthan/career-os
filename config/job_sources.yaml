@@ -1,0 +1,23 @@
+# Job discovery source configuration
+# Add Greenhouse board tokens / Lever slugs / Ashby boards for live pulls.
+# LinkedIn/Indeed/Workday remain disabled until explicitly approved.
+
+enabled_sources:
+  - greenhouse
+  - lever
+  - ashby
+  - remoteok
+  # - linkedin
+  # - indeed
+  # - workday
+  # - google_jobs
+  # - company_sites
+
+greenhouse_boards: []
+# Example: ["stripe", "airbnb"]
+
+lever_companies: []
+# Example: ["netflix"]
+
+ashby_boards: []
+# Example: ["openai"]

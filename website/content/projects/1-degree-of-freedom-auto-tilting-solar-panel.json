@@ -1,0 +1,27 @@
+{
+  "title": "1 Degree of Freedom Auto-Tilting Solar Panel",
+  "organization": "Texas A&M University",
+  "location": "College Station",
+  "start_date": "2025-08-01",
+  "end_date": "2025-12-01",
+  "problem": "Static PV panels underutilize available solar resource.",
+  "objectives": [
+    "Design a sensor-less 1DOF solar tracking system"
+  ],
+  "methods": [
+    "Geometry-based sun path prediction",
+    "Low-cost test rig",
+    "DAQ with Arduino Nano"
+  ],
+  "technologies": [
+    "Arduino Nano"
+  ],
+  "results": [
+    "65.9% increase in energy yield vs static PV panels during experimentation"
+  ],
+  "lessons": [],
+  "github": null,
+  "report": null,
+  "images": [],
+  "videos": []
+}

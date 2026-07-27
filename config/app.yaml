@@ -1,0 +1,23 @@
+# Non-secret application configuration
+app:
+  name: career-os
+  schema_version: "1.0.0"
+
+paths:
+  profile_dir: profile
+  generated_dir: generated
+  database_dir: database
+  logs_dir: logs
+
+logging:
+  level: INFO
+
+features:
+  job_discovery: false
+  ranking: false
+  resume_generation: false
+  cover_letters: false
+  playwright_assist: false
+  portfolio_sync: false
+  analytics: false
+  orchestration: false

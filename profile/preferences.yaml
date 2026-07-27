@@ -1,0 +1,30 @@
+# Job search & runtime preferences (non-secret)
+# Confirmed: US + Remote focus; no salary floor.
+# Remaining: see profile/PROFILE_TODO.md
+
+search:
+  countries: ["United States"]
+  states: []  # TODO: any state preferences beyond nationwide US?
+  remote: true
+  hybrid: true  # TODO: confirm
+  onsite: true  # TODO: confirm
+  salary_floor: null  # explicit: no salary expectation
+  include_internships: true
+  include_graduate_roles: false  # TODO: confirm
+  include_research_roles: true  # TODO: confirm
+  keywords:
+    - "mechanical engineering intern"
+    - "CAE"
+    - "thermal"
+    - "energy systems"
+    - "ANSYS"
+    - "SolidWorks"
+  blacklist_companies: []  # TODO
+  preferred_companies: []  # TODO
+
+notifications:
+  daily_digest: true
+  channel: "stdout"  # stdout | email
+
+automation:
+  auto_submit_applications: false  # NEVER enable without explicit policy change
